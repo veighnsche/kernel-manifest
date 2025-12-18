@@ -22,13 +22,13 @@
   </project>
 
   <!-- FORKED: kernel/devices/google/gs101 -> kernel-gs101.git -->
-  <project path="private/devices/google/gs101" name="kernel-gs101" remote="github" revision="baseline-android16" groups="partner">
+  <project path="private/devices/google/gs101" name="kernel-gs101" remote="github" revision="baseline-raviole" groups="partner">
     <linkfile dest="build_gs101.sh" src="build_gs101.sh"/>
     <linkfile dest=".c1.bazelrc" src="device.bazelrc"/>
   </project>
 
   <!-- FORKED: kernel/devices/google/raviole -> kernel-devices-google-raviole.git -->
-  <project path="private/devices/google/raviole" name="kernel-devices-google-raviole" remote="github" revision="baseline-android16" groups="partner,raviole">
+  <project path="private/devices/google/raviole" name="kernel-devices-google-raviole" remote="github" revision="baseline-raviole" groups="partner,raviole">
     <linkfile dest="build_raviole.sh" src="build_raviole.sh"/>
     <linkfile dest=".d13.bazelrc" src="device.bazelrc"/>
   </project>
@@ -92,7 +92,7 @@
   <project path="private/google-modules/bluetooth/qcom" name="kernel/google-modules/bluetooth/qcom" groups="partner"/>
 
   <!-- FORKED: kernel/google-modules/bms -> kernel-bms.git -->
-  <project path="private/google-modules/bms" name="kernel-bms" remote="github" revision="baseline-android16" groups="partner"/>
+  <project path="private/google-modules/bms" name="kernel-bms" remote="github" revision="baseline-raviole" groups="partner"/>
 
   <project path="private/google-modules/display/samsung" name="kernel/google-modules/display/samsung" groups="partner"/>
   <project path="private/google-modules/display/common" name="kernel/google-modules/display/common" groups="partner"/>
